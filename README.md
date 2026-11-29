@@ -127,6 +127,7 @@ All components share a common ground.
 
 ---
 
+<a id="working-principle"></a>
 ## ⚙️ Working Principle
 
 1. The MQ-2 sensor monitors smoke and certain combustible gases.
