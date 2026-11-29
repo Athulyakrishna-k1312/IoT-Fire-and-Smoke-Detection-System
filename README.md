@@ -126,7 +126,7 @@ All components share a common ground.
 
 <!-- Add your actual circuit diagram here -->
 
-![Circuit Diagram]([images/circuit_diagram.png](https://github.com/Athulyakrishna-k1312/IoT-Fire-and-Smoke-Detection-System/blob/5344c91c811aa4936f516d7aaaf149b17ca120bd/images/circuit_diagram.jpg))
+![Circuit Diagram](images/circuit_diagram.jpg)
 
 ---
 
