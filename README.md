@@ -237,13 +237,10 @@ Connect the ESP32 to your computer, select the appropriate board and port in Ard
 
 ### Hardware Setup
 
-<!-- Add an actual photograph of your completed prototype -->
+<div align="center">
+  <img src="images/hardware_setup.jpg" width="350" alt="Hardware Setup">
+</div>
 
-![Hardware Setup](Images/hardware_setup.jpg)
-
-### Circuit Diagram
-
-![Circuit Diagram](Images/circuit_diagram.png)
 
 ### Blynk Notifications
 
@@ -253,7 +250,15 @@ Connect the ESP32 to your computer, select the appropriate board and port in Ard
   <img src="images/Blynk_fire_alert.png" width="350" alt="Blynk Fire Alert">
   <img src="images/Blynk_smoke_alert.png" width="350" alt="Blynk Smoke Alert">
 </div>
----
+
+### Demo Video
+
+<div align="center">
+  🎥 <a href="https://drive.google.com/file/d/14fdTp_qNUhxHLi3hLg_EHgVfM41ko2br/view?usp=sharing">
+    Watch Project Demo Video
+  </a>
+</div>
+
 
 ## 👥 Team
 
