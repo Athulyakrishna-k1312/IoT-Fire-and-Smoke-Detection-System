@@ -166,25 +166,17 @@ The ESP32 updates sensor status every second and sends notifications with a mini
 ## 📁 Project Structure
 
 ```text
-IoT-Fire-and-Smoke-Detection-System/
+IoT-Fire-Smoke-Detection/
 │
 ├── README.md
+├── Fire_Smoke_Detection.ino
+|
 │
-├── Fire_Smoke_Detection/
-│   └── Fire_Smoke_Detection.ino
-│
-├── Circuit_Diagram/
-│   └── circuit_diagram.png
-│
-├── Images/
-│   ├── hardware_setup.jpg
-│   ├── blynk_dashboard.jpg
-│   └── notification.jpg
-│
-├── Project_Report/
-│   └── Project_Report.pdf
-│
-└── .gitignore
+└── images/
+    ├── Blynk_fire_alert.png
+    ├── Blynk_smoke_alert.png
+    ├── circuit_diagram.jpg
+    └── hardware_setup.jpg
 ```
 
 ---
