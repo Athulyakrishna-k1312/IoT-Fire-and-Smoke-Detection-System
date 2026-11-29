@@ -13,7 +13,7 @@
 <br/>
 
 ![Academic Project](https://img.shields.io/badge/Academic_Project-S7-blue?style=flat-square)
-![Open Elective](https://img.shields.io/badge/Open_Elective-ECD481-orange?style=flat-square)
+![Open Elective](https://img.shields.io/badge/Open_Elective-ECT445-orange?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 <br/>
@@ -257,8 +257,10 @@ Connect the ESP32 to your computer, select the appropriate board and port in Ard
 
 <!-- Add an actual screenshot of your Blynk notification -->
 
-![Blynk Notification](Images/notification.jpg)
-
+<div align="center">
+  <img src="images/Blynk_fire_alert.png" width="350" alt="Blynk Fire Alert">
+  <img src="images/Blynk_smoke_alert.png" width="350" alt="Blynk Smoke Alert">
+</div>
 ---
 
 ## 👥 Team
@@ -270,18 +272,11 @@ Developed as a collaborative project by:
 - Ranjini
 - Athulyakrishna
 
-**Course:** S7 Open Elective – ECD481
+**Course:** S7 Open Elective – ECT445
 
 ---
 
-## 🔮 Future Improvements
 
-- Improve sensor detection accuracy.
-- Integrate additional environmental sensors.
-- Include battery backup.
-- Improve notification and alert mechanisms.
-
----
 
 ## ⚠️ Disclaimer
 
