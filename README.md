@@ -169,7 +169,6 @@ IoT-Fire-Smoke-Detection/
 ├── README.md
 ├── Fire_Smoke_Detection.ino
 |
-│
 └── images/
     ├── Blynk_fire_alert.png
     ├── Blynk_smoke_alert.png
