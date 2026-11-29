@@ -126,7 +126,7 @@ All components share a common ground.
 
 <!-- Add your actual circuit diagram here -->
 
-![Circuit Diagram](Images/circuit_diagram.png)
+![Circuit Diagram](images/circuit_diagram.png)
 
 ---
 
