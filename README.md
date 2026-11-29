@@ -32,14 +32,11 @@
 - [Hardware Components](#-hardware-components)
 - [Circuit Connections](#-circuit-connections)
 - [Working Principle](#-working-principle)
-- [Blynk Integration](#-blynk-integration)
+- [Blynk Integration](#-blynk-iot-integration)
 - [Project Structure](#-project-structure)
 - [Getting Started](#-getting-started)
 - [Project Gallery](#-project-gallery)
 - [Team](#-team)
-- [Future Improvements](#-future-improvements)
-
----
 
 ## 🔍 Overview
 
@@ -273,13 +270,6 @@ Developed as a collaborative project by:
 
 ---
 
-
-
-## ⚠️ Disclaimer
-
-This project is an educational prototype developed for academic purposes. It is not a certified fire alarm or a replacement for professional fire safety systems.
-
----
 
 <div align="center">
 
