@@ -31,7 +31,7 @@
 - [Features](#-features)
 - [Hardware Components](#-hardware-components)
 - [Circuit Connections](#-circuit-connections)
-- [Working Principle](#-working-principle)
+- [Working Principle](#working-principle)
 - [Blynk Integration](#-blynk-iot-integration)
 - [Project Structure](#-project-structure)
 - [Getting Started](#-getting-started)
